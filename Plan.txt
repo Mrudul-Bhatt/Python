@@ -1,0 +1,31 @@
+Python (about 1.5 weeks)
+
+Fluent Python (2nd ed.) by Luciano Ramalho: the best fit for experienced developers. Read the data model, type hints, and async chapters rather than the whole book.
+Official Python tutorial (docs.python.org/3/tutorial): a quick skim to learn the syntax and idioms, since you'll be mapping concepts from C#.
+Real Python (realpython.com): good for individual topics such as asyncio, decorators, context managers, and virtual environments.
+asyncio docs (docs.python.org/3/library/asyncio.html): read this alongside Real Python's asyncio guide. Compare async/await and event loops to .NET's Task model, because the similarities will speed you up.
+Typing and mypy (mypy.readthedocs.io): the "Getting started" and "Type hints cheat sheet" pages are enough.
+Pydantic docs (docs.pydantic.dev): read the Models, Validators, and Settings sections. Pydantic is central to structured LLM output.
+FastAPI tutorial (fastapi.tiangolo.com/tutorial): the official tutorial is excellent. Do it end to end, including dependency injection and async endpoints.
+pytest docs (docs.pytest.org): fixtures, parametrize, and pytest-asyncio. Since you work test-first, set up pytest from day one and write the tests before the code.
+uv or Poetry for dependency management. uv (docs.astral.sh/uv) is the fast modern option.
+
+LLM APIs (about 1.5 weeks)
+
+Anthropic docs (docs.claude.com): read the Messages API, Streaming, Tool use, and Structured outputs pages, plus the prompt engineering overview.
+Anthropic Cookbook (github.com/anthropics/anthropic-cookbook): runnable notebooks for tool use, RAG, and agents patterns.
+Anthropic's courses repo (github.com/anthropics/courses): free hands-on notebooks on prompting and tool use.
+OpenAI docs (platform.openai.com/docs): cover Chat Completions/Responses, streaming, function calling, and structured outputs. Learning both APIs shows you can work across providers.
+OpenAI Cookbook (cookbook.openai.com): practical examples for function calling and structured outputs.
+DeepLearning.AI short courses (deeplearning.ai/short-courses): free, 1-hour courses. The ones on function calling and structured output are good for this phase.
+Hamel Husain's blog (hamel.dev): practical writing on LLM evals and prompting, which will help later in Project 1.
+
+Suggested pacing
+
+Days 1-5: Python syntax, typing, and pytest. Build small throwaway scripts.
+Days 6-10: Async, pydantic, and the FastAPI tutorial.
+Days 11-16: Call the Anthropic and OpenAI APIs directly with raw SDK usage and no frameworks. Cover streaming, tool use, and JSON/structured output validated with pydantic.
+Days 17-21: Build the small project, such as a CLI or FastAPI service that streams answers and calls one or two tools. Add pytest coverage, with the API mocked in tests.
+A tip
+
+Avoid LangChain and similar frameworks in this phase. Using the raw SDKs teaches you what the abstractions hide, and interviewers often ask about exactly that.
