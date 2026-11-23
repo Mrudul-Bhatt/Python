@@ -1,6 +1,7 @@
 {
 	"editor.fontFamily": "MonoLisaCode Trial",
 	"python.analysis.typeCheckingMode": "basic",
-	"markdown.preview.fontSize": 12
+	"markdown.preview.fontSize": 12,
+	"editor.fontSize": 13
 }
 
