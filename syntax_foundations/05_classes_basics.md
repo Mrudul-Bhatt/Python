@@ -1,6 +1,6 @@
 # 5. Classes basics: class, __init__, self, instance vs class attributes, modules/imports
 
-Part of the "0.5 Python Syntax Foundations" crash course in [PYTHON_PHASE_PLAN.md](../PYTHON_PHASE_PLAN.md). This is the last syntax-foundations topic before returning to Fluent Python Chapter 1.
+Part of the "0.5 Python Syntax Foundations" crash course in [03_PYTHON_PHASE_PLAN.md](../PLANNING_DOCS/03_PYTHON_PHASE_PLAN.md). This is the last syntax-foundations topic before returning to Fluent Python Chapter 1.
 
 ## Defining a class
 

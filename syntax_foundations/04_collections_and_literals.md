@@ -1,6 +1,6 @@
 # 4. Core collections & literals: list, tuple, dict, set, slicing, comprehensions
 
-Part of the "0.5 Python Syntax Foundations" crash course in [PYTHON_PHASE_PLAN.md](../PYTHON_PHASE_PLAN.md).
+Part of the "0.5 Python Syntax Foundations" crash course in [03_PYTHON_PHASE_PLAN.md](../PLANNING_DOCS/03_PYTHON_PHASE_PLAN.md).
 
 ## Quick comparison
 

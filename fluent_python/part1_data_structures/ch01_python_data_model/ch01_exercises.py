@@ -1,7 +1,7 @@
 """
 Chapter 1 exercises — The Python Data Model (Fluent Python, Part I).
 
-See ../../PYTHON_PHASE_PLAN.md and ../../syntax_foundations/ for the
+See ../../../PLANNING_DOCS/03_PYTHON_PHASE_PLAN.md and ../../../syntax_foundations/ for the
 preceding syntax crash course that these exercises assume.
 """
 

@@ -1,6 +1,6 @@
 # 1. Variables, basic types, truthiness, and `None`
 
-Part of the "0.5 Python Syntax Foundations" crash course in [PYTHON_PHASE_PLAN.md](../PYTHON_PHASE_PLAN.md), done before Fluent Python Chapter 1 since that book assumes you already know basic Python syntax.
+Part of the "0.5 Python Syntax Foundations" crash course in [03_PYTHON_PHASE_PLAN.md](../PLANNING_DOCS/03_PYTHON_PHASE_PLAN.md), done before Fluent Python Chapter 1 since that book assumes you already know basic Python syntax.
 
 ## Variables — no declarations, no static types
 

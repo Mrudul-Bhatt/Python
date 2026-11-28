@@ -1,6 +1,6 @@
 # Python Phase Plan (Phase-1)
 
-Topic-wise checklist for the Python half of Phase-1 (see [Plan.txt](Plan.txt)). Restructured around Fluent Python (2nd ed.)'s 5 parts as the backbone, going deep rather than skimming — this extends the original 1.5-week budget for the Python phase; LLM APIs phase starts once this is done, not on a fixed date. Chapter numbers/titles are from memory of the 2nd edition; double-check against your copy if a title looks off.
+Topic-wise checklist for the Python half of Phase-1 (see [02_Plan.txt](02_Plan.txt)). Restructured around Fluent Python (2nd ed.)'s 5 parts as the backbone, going deep rather than skimming — this extends the original 1.5-week budget for the Python phase; LLM APIs phase starts once this is done, not on a fixed date. Chapter numbers/titles are from memory of the 2nd edition; double-check against your copy if a title looks off.
 
 ## 0. Environment setup — DONE
 - [x] Install `uv`, init project (`uv init`)
@@ -56,4 +56,4 @@ Fluent Python assumes you already read/write basic Python — it's written for i
 
 ---
 
-Next up after this: LLM APIs phase (raw Anthropic + OpenAI SDK usage — see Plan.txt). No LangChain in Phase-1.
+Next up after this: LLM APIs phase (raw Anthropic + OpenAI SDK usage — see 02_Plan.txt). No LangChain in Phase-1.

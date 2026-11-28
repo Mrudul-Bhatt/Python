@@ -1,6 +1,6 @@
 ## Chapter 21: Asynchronous Programming
 
-This is the chapter your original Plan.txt specifically called out — "compare async/await and event loops to .NET's Task model, because the similarities will speed you up." It's also where Chapter 17's generator mechanics and Chapter 19's GIL discussion directly converge, and it's the pattern you'll actually use once you start calling LLM APIs.
+This is the chapter your original plan (`PLANNING_DOCS/02_Plan.txt`) specifically called out — "compare async/await and event loops to .NET's Task model, because the similarities will speed you up." It's also where Chapter 17's generator mechanics and Chapter 19's GIL discussion directly converge, and it's the pattern you'll actually use once you start calling LLM APIs.
 
 ### `async def` — a coroutine function, closely related to a generator function
 

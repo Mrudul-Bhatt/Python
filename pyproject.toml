@@ -7,7 +7,9 @@ authors = [
     { name = "radicle-mrudul", email = "mrudul1203bhatt@gmail.com" }
 ]
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "pydantic>=2.14.4",
+]
 
 [project.scripts]
 phase1-python = "phase1_python:main"
@@ -18,5 +20,12 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "mypy>=2.4.0",
     "pytest>=9.1.1",
 ]
+
+[tool.mypy]
+plugins = ["pydantic.mypy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "applied"]
